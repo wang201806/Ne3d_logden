@@ -1,0 +1,6 @@
+#!/bin/bash
+
+#ulimit -s unlimited need to be execute before run "run.x"
+ifx m_mrgrnk.f90 -c
+ifx tomo_sph_logden_rwt.f90  m_mrgrnk.o -O2 -heap-arrays -o run_rwt.x
+echo "run_rwt.x is created!"

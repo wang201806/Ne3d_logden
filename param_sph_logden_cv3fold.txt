@@ -1,0 +1,9 @@
+0.20			   ! sp: ratio of extracted row to total row number of matrix A
+3			   ! mfold: m-fold cross-validation
+5			   ! msz: number of mu values
+0.005 0.01 0.1 0.5 1.0  ! mu: values of regularization parameter
+0.005                       ! tol: Iteration tolerance; stop when dY/Y>tol for CG
+0                          ! resume: 0-no, 1-yes (choice for new or resume run)
+0                          ! sav_res:  0-no, 1-yes (option for saving the middle result for resume run)
+0                          ! sav_iter: 0-no, 1-yes (option for saving data and reg. errors for each step)
+'CR2098-P1/Buff_Asp_p361t181r51.dat'          ! filename of Abuffname containing matrix A and ydata
